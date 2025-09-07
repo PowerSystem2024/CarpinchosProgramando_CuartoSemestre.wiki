@@ -23,8 +23,9 @@ Durante el cursado se profundiza en:
 # 📁 Estructura del repositorio
 ```
 📦 CarpinchosProgramando_CuartoSemestre/
-├── 📄 README.md
-└── 📁TECNICATURA_CuartoSemestre/
+├── 📄 README.md                          # Descripción general
+├── 🗜 .gitignore                          # Archivos ignorados por Git.
+└── 📁 TECNICATURA_CuartoSemestre/        # Carpeta organizada por lenguajes y contenido de la materia
     ├── Brief/
     ├── CodigoJuego/
     │   └── JuegodeAang/
@@ -50,5 +51,5 @@ Durante el cursado se profundiza en:
     │   ├── Quiz01/
     │   ├── Quiz02/
     │   └── ...
-    └── SCRUM_MASTER.md
+    └── SCRUM_MASTER.md                    # Guía de roles por Sprint.
 ```
