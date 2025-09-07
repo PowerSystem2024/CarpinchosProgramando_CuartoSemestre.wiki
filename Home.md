@@ -21,6 +21,10 @@ Durante el cursado se profundiza en:
 <br>
 
 # 📁 Estructura del repositorio
+
+El repositorio está organizado en carpetas según los lenguajes, prácticas y proyectos trabajados durante el semestre. <br>
+Esta estructura facilita ubicar el código y los ejercicios de clase.
+
 ```
 📦 CarpinchosProgramando_CuartoSemestre/
 ├── 📄 README.md                          # Descripción general
