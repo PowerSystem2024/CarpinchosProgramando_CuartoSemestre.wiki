@@ -61,7 +61,7 @@ Esta estructura facilita ubicar el código y los ejercicios de clase.
 
 [Ir al repositorio ➡](https://github.com/PowerSystem2024/CarpinchosProgramando_CuartoSemestre)
 
-</div>
+</div><br>
 
 # 🌀 Metodología de trabajo
 
@@ -74,3 +74,9 @@ En **Carpinchos Programando** aplicamos la metodología ágil **Scrum** para org
 * 📝 Al inicio de cada _Sprint_ definimos las tareas y al final revisamos los avances.
 
 * 💬 Realizamos reuniones de seguimiento para mantener el orden y registrar el progreso en la wiki y en GitHub.
+
+<br>
+
+# 🛒 Proyecto integrador: E-commerce
+
+El proyecto principal de la materia es el desarrollo de un E-commerce full-stack, donde integramos lo aprendido en backend, frontend y bases de datos.
