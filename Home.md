@@ -2,7 +2,7 @@
 
 ![ProgrBanner](https://github.com/user-attachments/assets/018fb4bb-1467-4fb0-aa5b-7458052eef5f)
 
-_Bienvenido a la wiki oficial de **Programación IV** de **Carpinchos Programando**. Este espacio está pensado para documentar nuestro recorrido durante el cuarto semestre._  </div>
+_Bienvenido a la wiki oficial de **Programación IV** de **Carpinchos Programando**. Este espacio está pensado para documentar nuestro recorrido durante el cuarto semestre._  </div><br>
 
 # 📘 Sobre la materia
 
@@ -18,3 +18,37 @@ Durante el cursado se profundiza en:
 * **Proyecto integrador:** Desarrollo de un _E-commerce_ full-stack, combinando múltiples tecnologías y simulando un entorno laboral real.
 
 *  Practicar la gestión de proyectos con metodologías ágiles como **Scrum** y el uso de **GitHub**.
+<br>
+
+# 📁 Estructura del repositorio
+```
+CarpinchosProgramando_CuartoSemestre/
+├── 📄 README.md
+└── 📁TECNICATURA_CuartoSemestre/
+    ├── Brief/
+    ├── CodigoJuego/
+    │   └── JuegodeAang/
+    ├── Diseño/
+    │   ├── Clase01/
+    │   ├── Clase02/
+    │   └── ...
+    ├── JAVA/
+    │   ├── Clase01/
+    │   ├── Clase02/
+    │   └── ...
+    ├── JAVASCRIPT/
+    │   └── E-Commerce2025/
+    ├── Node/
+    │   ├── Clase01/
+    │   ├── Clase02/
+    │   └── ...
+    ├── Python/
+    │   ├── Clase01/
+    │   ├── Clase02/
+    │   └── ...
+    ├── Quiz/
+    │   ├── Quiz01/
+    │   ├── Quiz02/
+    │   └── ...
+    └── SCRUM_MASTER.md
+```
