@@ -22,7 +22,7 @@ Durante el cursado se profundiza en:
 
 # 📁 Estructura del repositorio
 ```
-CarpinchosProgramando_CuartoSemestre/
+📦 CarpinchosProgramando_CuartoSemestre/
 ├── 📄 README.md
 └── 📁TECNICATURA_CuartoSemestre/
     ├── Brief/
