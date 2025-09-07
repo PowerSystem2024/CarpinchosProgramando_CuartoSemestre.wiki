@@ -17,3 +17,10 @@ Durante el cursado se profundiza en:
 
 * **Proyecto integrador:** Desarrollo de un _E-commerce_ full-stack, combinando múltiples tecnologías y simulando un entorno laboral real.
 
+### 🔹 Objetivos generales:
+
+✔ Aprender a trabajar con arquitecturas backend en **Java** _(Spring Boot)_ y **Node.js** _(JavaScript)_. <br>
+✔ Construir aplicaciones full-stack con el stack **PERN**.<br>
+✔ Aplicar principios de **UX/UI** en el desarrollo frontend.<br>
+✔ Desplegar un **E-commerce** funcional integrando backend, frontend y base de datos.<br>
+✔ Practicar la gestión de proyectos con metodologías ágiles como **Scrum** y el uso de **GitHub**.<br>
