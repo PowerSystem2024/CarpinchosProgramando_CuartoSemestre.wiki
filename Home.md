@@ -62,3 +62,15 @@ Esta estructura facilita ubicar el código y los ejercicios de clase.
 [Ir al repositorio ➡](https://github.com/PowerSystem2024/CarpinchosProgramando_CuartoSemestre)
 
 </div>
+
+# 🌀 Metodología de trabajo
+
+En **Carpinchos Programando** aplicamos la metodología ágil **Scrum** para organizarnos durante el semestre.
+
+* 📅 Cada semana funciona como un _Sprint_.
+
+* 👤 El rol de _Scrum Master_ rota entre los integrantes, para que todos puedan practicar la coordinación del equipo.
+
+* 📝 Al inicio de cada _Sprint_ definimos las tareas y al final revisamos los avances.
+
+* 💬 Realizamos reuniones de seguimiento para mantener el orden y registrar el progreso en la wiki y en GitHub.
