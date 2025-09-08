@@ -1,12 +1,16 @@
-# 🌀 Metodología Scrum
+<div align=center>
 
-## 1. Introducción
+![ProgrBanner](https://github.com/user-attachments/assets/018fb4bb-1467-4fb0-aa5b-7458052eef5f)
+
+</div>
+
+<h1 id=inicio> 🌀 Metodología Scrum</h1>
 
 En **Carpinchos Programando** aplicamos la metodología ágil **Scrum** para organizar el trabajo durante el semestre. Scrum nos permitió organizar nuestro trabajo semanalmente, asignar responsabilidades de forma clara y mantener un registro transparente de nuestros avances.
 
 Gracias a esta metodología, logramos coordinar el desarrollo de múltiples actividades y avanzar en el proyecto integrador: **E-Commerce**, además de mantener todo documentado en GitHub.
 
-## 2. 👥 Roles del equipo
+## 👥 Roles del equipo
 
 En nuestro equipo, los roles principales se organizaron de manera flexible:
 
@@ -28,7 +32,7 @@ En nuestro equipo, los roles principales se organizaron de manera flexible:
 
   * Se encargaba de priorizar las tareas del proyecto integrador, asegurando que los avances de cada semana contribuyeran al desarrollo del E-commerce.
 
-## 4. 📅 Eventos y reuniones
+## 📅 Eventos y reuniones
 
 Nuestro ciclo de trabajo semanal incluía varias reuniones:
 
@@ -56,7 +60,7 @@ Nuestro ciclo de trabajo semanal incluía varias reuniones:
 
   * Esto ayudó a optimizar la coordinación y resolver problemas de manera más ágil en semanas posteriores.
 
-## 5. Beneficios de la metodología Scrum
+## 💡 Beneficios de la metodología Scrum
 
 * Mejor coordinación y organización del equipo.
 
@@ -76,7 +80,7 @@ Nuestro ciclo de trabajo semanal incluía varias reuniones:
 
 * Mantuvimos un repositorio completo con todas las clases y recursos, garantizando la trazabilidad de todo el semestre.
 
-## 6. Consejos y aprendizajes
+## 🎯 Consejos y aprendizajes
 
 * Definir un Scrum Master rotativo ayuda a mantener la motivación y la responsabilidad compartida.
 
