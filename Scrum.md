@@ -25,10 +25,6 @@ En nuestro equipo, los roles principales se organizaron de manera flexible:
   * Todos los integrantes participan activamente en el proyecto integrador y en las tareas semanales.
   * Cada semana, un miembro sube al GitHub las clases de la semana (Java, Python, JavaScript, Node.js, diseño) para que queden documentadas y accesibles para todo el equipo.
 
-* **Product Owner (implícito):**
-
-  * Se encargaba de priorizar las tareas del proyecto integrador, asegurando que los avances de cada semana contribuyeran al desarrollo del E-commerce.
-
 ## 📅 Eventos y reuniones
 
 <img width="300" align=right  src="https://github.com/user-attachments/assets/af5c3de4-8225-41d4-9bfa-da5f35892a5e" />
