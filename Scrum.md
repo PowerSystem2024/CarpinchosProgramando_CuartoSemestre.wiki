@@ -43,8 +43,6 @@ Nuestro ciclo de trabajo semanal incluía varias reuniones:
   * Durante la semana nos reuníamos dos veces o más para trabajar en las tareas asignadas, resolver dudas sobre las clases y avanzar en conjunto en el proyecto integrador.
   * Estas reuniones permitían revisar avances, coordinar soluciones y ajustar prioridades si surgían dificultades.
 
-<img width="350" align=right  src="https://github.com/user-attachments/assets/af5c3de4-8225-41d4-9bfa-da5f35892a5e" />
-
 * **Rotación del Scrum Master:**
 
   * Cada semana cambiaba el Scrum Master según el orden definido por la ruleta inicial.
@@ -76,6 +74,8 @@ Nuestro ciclo de trabajo semanal incluía varias reuniones:
 * Mantuvimos un repositorio completo con todas las clases y recursos, garantizando la trazabilidad de todo el semestre.
 
 ## 🎯 Consejos y aprendizajes
+
+<img width="350" align=right  src="https://github.com/user-attachments/assets/af5c3de4-8225-41d4-9bfa-da5f35892a5e" />
 
 * Definir un Scrum Master rotativo ayuda a mantener la motivación y la responsabilidad compartida.
 
