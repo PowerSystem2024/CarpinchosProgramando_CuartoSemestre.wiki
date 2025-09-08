@@ -1,4 +1,10 @@
 # 📚 Índice 
 
 * [🏠 Inicio](Home)
-* [📖 Guia de clases por lenguaje](Guia-de-clases)
+* [📖 Guía de clases por lenguaje](Guia-de-clases)
+* [🌀 Metodología Scrum](Scrum)
+
+# 🛠️ Proyectos prácticos
+
+* [🛒 E-Commerce básico](e-commerce-basico)
+* [🎮 Avatar - La leyenda de Aang](Avatar)
