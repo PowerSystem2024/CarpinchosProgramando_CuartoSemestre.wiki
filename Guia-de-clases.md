@@ -10,11 +10,6 @@ Aquí resumimos el trabajo realizado a lo largo del semestre, organizado por cla
 Incluye tanto prácticas en _Java, Python_ y _JavaScript_ como proyectos destacados en _Node, PERN, diseño_ y _e-commerce_.
 
 ## ☕ Java (Spring Boot)
-### 🔸 Objetivos:
-
-* Crear APIs REST utilizando **Spring Security** y **JPA**.
-* Conectar aplicaciones con bases de datos relacionales _(MySQL / PostgreSQL)_.
-* Construir proyectos escalables aplicando principios de arquitectura backend.
 
 ### 🔸 Clases y temas vistos:
 
@@ -32,97 +27,56 @@ Incluye tanto prácticas en _Java, Python_ y _JavaScript_ como proyectos destaca
 * `Clase 12` – Nueva aplicación con Spring Boot (parte 2).
 * `Clase 13` – Nueva aplicación con Spring Boot (parte 3).
 
-### 🔸 Actividades destacadas:
-
-* 📚 Sistema Estudiantes – CRUD con conexión a base de datos.
-* 📖 Tienda de Libros – Integración de Swing con Spring Boot.
-* 🛠️ Aplicación final con Spring Boot – Consolidación de conceptos.
-
-
 ***
 
 ## 🌐 Node.js
 
-### 🔸 Objetivos:
-
-* Desarrollar APIs REST utilizando **Express.js**.
-* Implementar autenticación con **JWT** para proteger rutas y usuarios.
-* Integrar **WebSockets** para comunicación en tiempo real entre cliente y servidor.
-* Conectar con bases de datos y aplicar principios de arquitectura backend.
-
 ### 🔸 Clases y temas vistos:
 
-* `Clase 1` – Introducción a Node.js y Express.
-* `Clase 2` – Configuración de proyecto y rutas básicas.
-* `Clase 3` – Middlewares y manejo de errores.
-* `Clase 4` – Conexión a base de datos (MongoDB/MySQL).
-* `Clase 5` – CRUD con Express.js.
-* `Clase 6` – Implementación de JWT para autenticación.
-* `Clase 7` – Manejo de sesiones y roles.
-* `Clase 8` – WebSockets con Socket.IO (parte 1).
-* `Clase 9` – WebSockets con Socket.IO (parte 2).
-* `Clase 10` – Proyecto integrador en Node.js.
-
-### 🔸 Actividades destacadas:
-
-* ⚡ API REST con Express.js –  Rutas, controladores y middlewares.
-* 🔑 Autenticación JWT –  Registro, login y protección de endpoints.
-* 🔄 WebSockets en tiempo real –  Chat básico con Socket.IO.
-* 🚀 Proyecto final –  Aplicación completa con Node.js, Express, JWT y WebSockets.
+* `Clase 1` – Instalación de Node.
+* `Clase 2` – Node básico.
+* `Clase 3` – Pruebas de ejecución.
+* `Clase 4` – Profundizamos teoría de Node.
+* `Clase 5` – Node sincronía.
+* `Clase 6` – Node Variables de entorno.
+* `Clase 7` – Node Herramientas de desarrollo y producción.
+* `Clase 8` – Node Callbacks.
+* `Clase 9` – Node Callbacks Hell.
+* `Clase 10` – Node Promises -> resolve and reject.
+* `Clase 11` – Node async await.
+* `Clase 12` – Node Módulos -> Global.
 
 ---
 
-# 🖥️ PERN Stack
+# 🐍 Python
 
-### 🔸 Objetivos:
+### 🔸 Clases y temas vistos:
 
-Modelar bases de datos relacionales con PostgreSQL.
+* `Clase 1` – Laboratorio en Python.
+* `Clase 2` – Sistemas Numéricos y entorno profesional 1 (Preparación del entorno de Python y Linux/WSL).
+* `Clase 3` – Sistemas Numéricos y Strings con entorno profesional 2 (Git y claves SSH).
+* `Clase 4` – Entorno Profesional 3 (Configuración de proyecto Python, paquetes y Docker).
+* `Clase 5` – Entorno Profesional 4.
+* `Clase 6` – Profundización en Strings y análisis de proyecto en Python.
+* `Clase 7` – Error 0x80070422 en Windows, Pygame parte 1.
+* `Clase 8` – Pygame parte 2.
+* `Clase 9` – Pygame parte 3.
+* `Clase 10` – Entorno profesional parte 5.
+* `Clase 11` – Entorno profesional parte 6.
+* `Clase 12` – Entorno profesional parte 7.
+* `Clase 13` – Cuestionario Python.
 
-Desarrollar APIs con Express.js para interactuar con la base de datos.
+---
 
-Implementar un frontend responsive con React y Tailwind CSS.
+# 🟨 JavaScript
 
-Integrar todos los componentes en una arquitectura full-stack.
+---
 
-Clases y temas vistos:
+# 🎨 Diseño para Developers
 
-Clase 1 – Introducción al stack PERN y configuración inicial.
+### 🔸 Clases y temas vistos:
 
-Clase 2 – Modelado de base de datos en PostgreSQL.
+* `Clase 1` – Bases del diseño: proceso creativo, composición, responsive design, metodologías y accesibilidad.
+* `Clase 2` – UX/UI: wireframes, moodboard, teoría del color y paletas.
+* `Clase 3` – Tipografía, grillas y layout, guías de estilo, imágenes, gráficos en movimiento y repaso general.
 
-Clase 3 – Creación de APIs con Express.js conectadas a PostgreSQL.
-
-Clase 4 – Fundamentos de React: componentes, props y estado.
-
-Clase 5 – Hooks principales (useState, useEffect).
-
-Clase 6 – Estilos con Tailwind CSS.
-
-Clase 7 – Consumo de APIs desde React con fetch/axios.
-
-Clase 8 – Autenticación y manejo de sesiones en PERN.
-
-Clase 9 – Despliegue de aplicaciones full-stack.
-
-Actividades destacadas:
-
-🗄️ Modelo de base de datos – Diseño de tablas y relaciones en PostgreSQL.
-
-⚡ API REST con Express – CRUD completo conectado a la base de datos.
-
-🎨 Interfaz responsive – Frontend con React + Tailwind.
-
-🚀 Mini proyecto integrador – Aplicación full-stack con PERN.
-
-
-PERN Stack
-Modelar bases de datos con PostgreSQL.
-Desarrollar un frontend responsive con React y Tailwind CSS.
-
-
-Diseño para Developers
-Prototipar interfaces con Figma/Adobe XD.
-Implementar diseños accesibles y responsive.
-E-commerce
-Integrar pasarelas de pago (MercadoPago/Stripe).
-Desplegar en la nube (AWS, Vercel, Render).
