@@ -1,7 +1,7 @@
 # 📚 Índice 
 
 * [🏠 Inicio](Home)
-* [📖 Guía de clases por lenguaje](Guia-de-clases)
+* [📖 Guía de contenidos por clase](Guia-de-clases)
 * [🌀 Metodología Scrum](Scrum)
 
 ## 🛠️ Proyectos prácticos
