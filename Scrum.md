@@ -75,6 +75,9 @@ Nuestro ciclo de trabajo semanal incluía varias reuniones:
 
 ## 🎯 Consejos y aprendizajes
 
+![20250908_0323_Carpinchos-Aprendiendo-Scrum_remix_01k4kzt1wqed6vnd8dep43gfg7](https://github.com/user-attachments/assets/af5c3de4-8225-41d4-9bfa-da5f35892a5e)
+
+
 * Definir un Scrum Master rotativo ayuda a mantener la motivación y la responsabilidad compartida.
 
 * Mantener reuniones frecuentes es clave para resolver problemas en tiempo real.
