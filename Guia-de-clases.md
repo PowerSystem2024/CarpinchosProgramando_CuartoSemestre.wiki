@@ -4,7 +4,7 @@
 
 </div>
 
-# 📖 Resumen de clases y proyectos
+<h1 id=inicio> 📖 Resumen de clases y proyectos</h1>
 
 Aquí resumimos el trabajo realizado a lo largo del semestre, organizado por clase y por área de desarrollo. <br>
 Incluye tanto prácticas en _Java, Python_ y _JavaScript_ como proyectos destacados en _Node, PERN, diseño_ y _e-commerce_.
@@ -97,4 +97,8 @@ Incluye tanto prácticas en _Java, Python_ y _JavaScript_ como proyectos destaca
 * `Clase 2` – UX/UI: wireframes, moodboard, teoría del color y paletas.
 * `Clase 3` – Tipografía, grillas y layout, guías de estilo, imágenes, gráficos en movimiento y repaso general.
 
+<br>
 
+---
+
+<div align="center"><a href="#inicio">⬆️ Volver arriba</a></div>
