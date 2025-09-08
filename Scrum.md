@@ -85,6 +85,13 @@ Nuestro ciclo de trabajo semanal incluía varias reuniones:
 
 * La combinación de planificación semanal con retrospectivas permite ajustar la metodología según las necesidades del equipo.
 
+## Integrantes
+
+| Integrantes|
+|Melina Aguilar | Mariana Aguilera | Mercedes Atim | Wanda Lanatta | Nicolás Mercado | Ezequiel Quiroz | Ana Paula Rios Garin |
+|--|--|--|-|-|-|-|
+|foto|foto|f|f|f|f|f|
+
 <br>
 
 ---
