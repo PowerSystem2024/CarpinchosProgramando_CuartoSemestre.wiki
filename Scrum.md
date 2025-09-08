@@ -31,6 +31,8 @@ En nuestro equipo, los roles principales se organizaron de manera flexible:
 
 ## 📅 Eventos y reuniones
 
+<img width="300" align=right  src="https://github.com/user-attachments/assets/af5c3de4-8225-41d4-9bfa-da5f35892a5e" />
+
 Nuestro ciclo de trabajo semanal incluía varias reuniones:
 
 * **Reunión inicial de Sprint (planificación):**
@@ -75,7 +77,7 @@ Nuestro ciclo de trabajo semanal incluía varias reuniones:
 
 ## 🎯 Consejos y aprendizajes
 
-<img width="300" align=right  src="https://github.com/user-attachments/assets/af5c3de4-8225-41d4-9bfa-da5f35892a5e" />
+
 
 * Definir un Scrum Master rotativo ayuda a mantener la motivación y la responsabilidad compartida.
 
@@ -85,12 +87,13 @@ Nuestro ciclo de trabajo semanal incluía varias reuniones:
 
 * La combinación de planificación semanal con retrospectivas permite ajustar la metodología según las necesidades del equipo.
 
-## Integrantes
+<br>
 
-| Integrantes|
+## 👥 Equipo de trabajo: Carpinchos Programando
+
 |Melina Aguilar | Mariana Aguilera | Mercedes Atim | Wanda Lanatta | Nicolás Mercado | Ezequiel Quiroz | Ana Paula Rios Garin |
-|--|--|--|-|-|-|-|
-|foto|foto|f|f|f|f|f|
+|-|-|-|-|-|-|-|
+|![Melina Aguilar](https://github.com/user-attachments/assets/0fb4ba85-930f-4777-94b4-884767802ce7)|![Mariana Aguilerajpg](https://github.com/user-attachments/assets/f00dede6-3b74-4b70-99d9-4b0ccba291df)|![MARIA MERCEDES ATIM](https://github.com/user-attachments/assets/72c3e9ee-58e1-4735-a5c4-03fdc6b6a22a)|![Wanda Lanatta](https://github.com/user-attachments/assets/82e64847-e9c7-489e-99f5-365f05440848)|![Nicolas Mercado](https://github.com/user-attachments/assets/169e8510-a8b6-4e47-a063-fee680e1f584)|![EzequielQuiroz](https://github.com/user-attachments/assets/f40a5e3c-8d07-4160-a4bc-43fa922b2ec1)|![AnaPaulaRíosGarín](https://github.com/user-attachments/assets/fe0a87d5-aa97-4c77-a388-6c9d863ef70c)|
 
 <br>
 
