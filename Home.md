@@ -95,6 +95,7 @@ Nuestro grupo esta trabajando en **CapyGaming**, un E-commerce de productos game
 
 ### 🔸 Repositorio del proyecto: [ CapyGaming](https://github.com/PowerSystem2024/CapyGaming-CarpinchosProgramando)
 
+<br>
 
 ---
 
