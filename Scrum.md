@@ -89,3 +89,9 @@ Nuestro ciclo de trabajo semanal incluía varias reuniones:
 * Documentar todo en GitHub facilita el seguimiento y evita pérdida de información.
 
 * La combinación de planificación semanal con retrospectivas permite ajustar la metodología según las necesidades del equipo.
+
+<br>
+
+---
+
+<div align="center"><a href="#inicio">⬆️ Volver arriba</a></div>
