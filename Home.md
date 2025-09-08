@@ -85,7 +85,7 @@ El proyecto principal de la materia es el desarrollo de un E-commerce full-stack
 
 Nuestro grupo esta trabajando en **CapyGaming**, un E-commerce de productos gamer.
 
-### ✨ Tecnologías utilizadas
+### 🔸 Tecnologías utilizadas
 
 * **Java + Spring Boot** (backend)
 * **Node.js** (ecosistema JavaScript)
@@ -93,7 +93,7 @@ Nuestro grupo esta trabajando en **CapyGaming**, un E-commerce de productos game
 * **HTML / CSS / JavaScript** (estructura y estilos)
 * **PostgreSQL** (base de datos)
 
-### 📌 Repositorio del proyecto
+### 🔸 Repositorio del proyecto
 👉 [CapyGaming – Carpinchos Programando](https://github.com/PowerSystem2024/CapyGaming-CarpinchosProgramando)
 
 
