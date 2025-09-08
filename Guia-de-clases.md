@@ -27,28 +27,9 @@ Incluye tanto prácticas en _Java, Python_ y _JavaScript_ como proyectos destaca
 * `Clase 12` – Nueva aplicación con Spring Boot (parte 2).
 * `Clase 13` – Nueva aplicación con Spring Boot (parte 3).
 
-***
-
-## 🌐 Node.js
-
-### 🔸 Clases y temas vistos:
-
-* `Clase 1` – Instalación de Node.
-* `Clase 2` – Node básico.
-* `Clase 3` – Pruebas de ejecución.
-* `Clase 4` – Profundizamos teoría de Node.
-* `Clase 5` – Node sincronía.
-* `Clase 6` – Node Variables de entorno.
-* `Clase 7` – Node Herramientas de desarrollo y producción.
-* `Clase 8` – Node Callbacks.
-* `Clase 9` – Node Callbacks Hell.
-* `Clase 10` – Node Promises -> resolve and reject.
-* `Clase 11` – Node async await.
-* `Clase 12` – Node Módulos -> Global.
-
 ---
 
-# 🐍 Python
+## 🐍 Python
 
 ### 🔸 Clases y temas vistos:
 
@@ -68,15 +49,52 @@ Incluye tanto prácticas en _Java, Python_ y _JavaScript_ como proyectos destaca
 
 ---
 
-# 🟨 JavaScript
+## 🟨 JavaScript
+
+### 🔸 Clases y temas vistos:
+
+* `Clase 1` – E-commerce básico parte 1.
+* `Clase 2` – E-commerce básico parte 2.
+* `Clase 3` – E-commerce básico parte 3.
+* `Clase 4` – E-commerce básico parte 4.
+* `Clase 5` – Stack PERN parte 1.
+* `Clase 6` – Stack PERN parte 2.
+* `Clase 7` – Stack PERN parte 3.
+* `Clase 8` – Stack PERN parte 4.
+* `Clase 9` – Stack PERN parte 5.
+* `Clase 10` – Stack PERN parte 6.
+* `Clase 11` – Stack PERN parte 7.
+* `Clase 12` – Proyecto Bomba parte 1.
+* `Clase 13` – Proyecto Bomba parte 2.
 
 ---
 
-# 🎨 Diseño para Developers
+## 🌐 Node.js
+
+### 🔸 Clases y temas vistos:
+
+* `Clase 1` – Instalación de Node.
+* `Clase 2` – Node básico.
+* `Clase 3` – Pruebas de ejecución.
+* `Clase 4` – Profundizamos teoría de Node.
+* `Clase 5` – Node sincronía.
+* `Clase 6` – Node Variables de entorno.
+* `Clase 7` – Node Herramientas de desarrollo y producción.
+* `Clase 8` – Node Callbacks.
+* `Clase 9` – Node Callbacks Hell.
+* `Clase 10` – Node Promises -> resolve and reject.
+* `Clase 11` – Node async await.
+* `Clase 12` – Node Módulos -> Global.
+* `Clase 13` – Node Módulos -> File System.
+
+---
+
+## 🎨 Diseño para Developers
 
 ### 🔸 Clases y temas vistos:
 
 * `Clase 1` – Bases del diseño: proceso creativo, composición, responsive design, metodologías y accesibilidad.
 * `Clase 2` – UX/UI: wireframes, moodboard, teoría del color y paletas.
 * `Clase 3` – Tipografía, grillas y layout, guías de estilo, imágenes, gráficos en movimiento y repaso general.
+
 
