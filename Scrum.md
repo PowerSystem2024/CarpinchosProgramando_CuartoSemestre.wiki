@@ -63,12 +63,6 @@ Nuestro ciclo de trabajo semanal incluía varias reuniones:
 
 * Mayor eficiencia en la integración de múltiples lenguajes y herramientas dentro de un solo proyecto.
 
-## ⚙️ Cómo impactó en nuestro proyecto integrador
-
-* Cada semana, mientras organizábamos las tareas y las clases, avanzábamos en el E-commerce, integrando nuevas funcionalidades.
-
-* La planificación ágil nos permitió adaptarnos rápidamente a problemas o cambios.
-
 * Mantuvimos un repositorio completo con todas las clases y recursos, garantizando la trazabilidad de todo el semestre.
 
 ## 🎯 Consejos y aprendizajes
