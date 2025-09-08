@@ -93,7 +93,6 @@ Nuestro grupo esta trabajando en **CapyGaming**, un E-commerce de productos game
 * **HTML / CSS / JavaScript** (estructura y estilos)
 * **PostgreSQL** (base de datos)
 
-### 🔸 Repositorio del proyecto
-👉 [CapyGaming – Carpinchos Programando](https://github.com/PowerSystem2024/CapyGaming-CarpinchosProgramando)
+### 🔸 Repositorio del proyecto: [ CapyGaming](https://github.com/PowerSystem2024/CapyGaming-CarpinchosProgramando)
 
 
