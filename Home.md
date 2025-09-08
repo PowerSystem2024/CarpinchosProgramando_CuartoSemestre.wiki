@@ -80,3 +80,20 @@ En **Carpinchos Programando** aplicamos la metodología ágil **Scrum** para org
 # 🛒 Proyecto integrador: E-commerce
 
 El proyecto principal de la materia es el desarrollo de un E-commerce full-stack, donde integramos lo aprendido en backend, frontend y bases de datos.
+
+<img width="350" align=right alt="LogoCapyGaming" src="https://github.com/user-attachments/assets/bf241857-203c-4296-a927-fea0eb49beba" />
+
+Nuestro grupo esta trabajando en **CapyGaming**, un E-commerce de productos gamer.
+
+### ✨ Tecnologías utilizadas
+
+* **Java + Spring Boot** (backend)
+* **Node.js** (ecosistema JavaScript)
+* **Vue.js** (frontend dinámico)
+* **HTML / CSS / JavaScript** (estructura y estilos)
+* **PostgreSQL** (base de datos)
+
+### 📌 Repositorio del proyecto
+👉 [CapyGaming – Carpinchos Programando](https://github.com/PowerSystem2024/CapyGaming-CarpinchosProgramando)
+
+
