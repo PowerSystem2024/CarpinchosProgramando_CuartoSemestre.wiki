@@ -52,6 +52,16 @@ Este proyecto se desarrolla con HTML, CSS y JavaScript, por lo que no requiere i
 
 ### 🔗 Acceso al código: [Carpeta del proyecto](https://github.com/PowerSystem2024/CarpinchosProgramando_CuartoSemestre/tree/main/TECNICATURA_CuartoSemestre/CodigoJuego/JuegodeAang/Avatar/public)
 
+## 📸 Capturas del juego
+
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/e811f79c-1358-4cec-8d62-5c14f9fa54e8" width="600">
+  <img src="https://github.com/user-attachments/assets/68129ed3-b361-4e41-bad0-29a958d956ff" width="600"><br>
+  <img src="https://github.com/user-attachments/assets/cfb78296-3b76-4caa-9a45-40d7fcbcc819" width="600">
+  <img src="https://github.com/user-attachments/assets/e11c7d19-efa2-4bf9-a10d-63f512cf30c2" width="600">
+</div>
+
+
 <br>
 
 ---
