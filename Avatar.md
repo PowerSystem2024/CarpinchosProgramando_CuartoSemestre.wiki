@@ -15,7 +15,7 @@ El proyecto se trabaja en _HTML, CSS_ y _JavaScript_, con un enfoque progresivo:
 * Botones ocultos y mensajes de error personalizados.
 * Interfaz dinámica con mejoras visuales progresivas.
 
-# 📖 Documentación por clases
+# 📖 Documentación por clases (en desarrollo)
 
 A continuación se detallarán las clases y avances del semestre actual, continuando la evolución del proyecto.
 
