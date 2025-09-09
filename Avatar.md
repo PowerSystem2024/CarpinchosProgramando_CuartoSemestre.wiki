@@ -7,7 +7,7 @@ Este proyecto consiste en el desarrollo de un juego interactivo temático, inspi
 
 El proyecto se trabaja en _HTML, CSS_ y _JavaScript_, con un enfoque progresivo: en cada clase/version se agregan nuevas funcionalidades, mejoras visuales o reglas de juego.
 
-## 🕹️ Funcionalidades implementadas hasta ahora
+## 🕹️ Funcionalidades implementadas durante el tercer semestre
 
 * Selección aleatoria de personajes.
 * Funciones específicas para ataques según el elemento.
