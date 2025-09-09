@@ -20,7 +20,6 @@ El proyecto se trabaja en _HTML, CSS_ y _JavaScript_, con un enfoque progresivo:
 A continuación se detallarán las clases y avances del semestre actual, continuando la evolución del proyecto.
 
 * `Clase 1` – **Estilos CSS iniciales**
-  * Repaso general de funcionalidades ya implementadas.
   * Aplicación de color y background al título y al sitio.
   * Elección de tipografía.
   * Uso de Flexbox y display para organizar elementos.
