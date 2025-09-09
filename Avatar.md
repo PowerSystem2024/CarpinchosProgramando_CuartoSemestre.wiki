@@ -18,3 +18,25 @@ El proyecto se trabaja en _HTML, CSS_ y _JavaScript_, con un enfoque progresivo:
 # 📖 Documentación por clases
 
 A continuación se detallarán las clases y avances del semestre actual, continuando la evolución del proyecto.
+
+* `Clase 1` – **Estilos CSS iniciales**
+  * Repaso general de funcionalidades ya implementadas.
+  * Aplicación de color y background al título y al sitio.
+  * Elección de tipografía.
+  * Uso de Flexbox y display para organizar elementos.
+  * Diseño responsive.
+
+* `Clase 2` – **Mejora de lógica y buenas prácticas**
+  * Aplicación del principio DRY (Don’t Repeat Yourself) en JavaScript.
+  * Uso de variables globales para reutilización en funciones.
+  * Colocar el script del archivo JS al final del HTML según buenas prácticas.
+
+* `Clase 3` – **Optimización y buenas prácticas**
+  * Introducción a la revisión de código como práctica profesional.
+  * Enfoque en optimización, limpieza y escalabilidad del código en JavaScript.
+  * Uso de variables globales y refuerzo de buenas prácticas.
+
+* `Clase 4` – **Programación Orientada a Objetos (POO)**
+  * Introducción al paradigma de objetos: clases, atributos y métodos.
+  * Aplicación práctica en el juego: cada personaje como objeto, creado a partir de una clase base.
+  * Uso de POO para escalar el juego y generar múltiples personajes con distintas propiedades.
