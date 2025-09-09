@@ -54,6 +54,13 @@ Este proyecto se desarrolla con HTML, CSS y JavaScript, por lo que no requiere i
 
 ## 📸 Capturas del juego
 
+## 🖼️ Capturas del juego
+
+| ![avatar2](https://github.com/user-attachments/assets/e811f79c-1358-4cec-8d62-5c14f9fa54e8) | ![avatar3](https://github.com/user-attachments/assets/68129ed3-b361-4e41-bad0-29a958d956ff) |
+|---|---|
+| ![avatar4](https://github.com/user-attachments/assets/cfb78296-3b76-4caa-9a45-40d7fcbcc819) | ![avatar5](https://github.com/user-attachments/assets/e11c7d19-efa2-4bf9-a10d-63f512cf30c2) |
+
+
 <div align="center">
   <img src="https://github.com/user-attachments/assets/e811f79c-1358-4cec-8d62-5c14f9fa54e8" width="400">
   <img src="https://github.com/user-attachments/assets/68129ed3-b361-4e41-bad0-29a958d956ff" width="400"><br>
