@@ -1,7 +1,7 @@
 
 <img width="980" height="112" alt="image" src="https://github.com/user-attachments/assets/9dbc3737-fce8-4d47-a77f-720a62bb95f3" />
 
-# 🔸 Introducción
+<h1 id=inicio> 🔸 Introducción</h1
 
 Este proyecto consiste en el desarrollo de un juego interactivo temático, inspirado en el universo de **Avatar: La Leyenda de Aang**. La idea es que los jugadores puedan experimentar con los cuatro elementos (agua, aire, fuego y tierra) a través de mecánicas de selección, ataque y reglas dinámicas.
 
@@ -51,3 +51,9 @@ Este proyecto se desarrolla con HTML, CSS y JavaScript, por lo que no requiere i
 **3.** ¡Listo! El juego se ejecuta automáticamente.
 
 ### 🔗 Acceso al código: [Carpeta del proyecto](https://github.com/PowerSystem2024/CarpinchosProgramando_CuartoSemestre/tree/main/TECNICATURA_CuartoSemestre/CodigoJuego/JuegodeAang/Avatar/public)
+
+<br>
+
+---
+
+<div align="center"><a href="#inicio">⬆️ Volver arriba</a></div>
