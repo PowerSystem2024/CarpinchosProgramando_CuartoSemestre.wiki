@@ -39,3 +39,15 @@ A continuación se detallarán las clases y avances del semestre actual, continu
   * Introducción al paradigma de objetos: clases, atributos y métodos.
   * Aplicación práctica en el juego: cada personaje como objeto, creado a partir de una clase base.
   * Uso de POO para escalar el juego y generar múltiples personajes con distintas propiedades.
+
+# ▶️ Cómo ejecutar el juego
+
+Este proyecto se desarrolla con HTML, CSS y JavaScript, por lo que no requiere instalación ni configuración adicional.
+
+### 🔹 Instrucciones:
+
+**1.** Clonar o descargar el repositorio del grupo Carpinchos Programando desde GitHub. <br>
+**2.** Abrir el archivo `avatar.html` en cualquier navegador web. <br>
+**3.** ¡Listo! El juego se ejecuta automáticamente.
+
+### 🔗 Acceso al código: [Carpeta del proyecto](https://github.com/PowerSystem2024/CarpinchosProgramando_CuartoSemestre/tree/main/TECNICATURA_CuartoSemestre/CodigoJuego/JuegodeAang/Avatar/public)
