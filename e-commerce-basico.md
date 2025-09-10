@@ -1,1 +1,1 @@
-
+<img width="1536" height="253" alt="20250909_2311_Banners de E-Commerce_simple_compose_01k4rp6xzde83vpbvxsaepapx7" src="https://github.com/user-attachments/assets/9da6f353-9ed8-46e7-b88e-2ddde80025a4" />
