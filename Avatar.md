@@ -5,7 +5,11 @@
 
 Este proyecto consiste en el desarrollo de un juego interactivo temático, inspirado en el universo de **Avatar: La Leyenda de Aang**. La idea es que los jugadores puedan experimentar con los cuatro elementos (agua, aire, fuego y tierra) a través de mecánicas de selección, ataque y reglas dinámicas.
 
-El proyecto se trabaja en _HTML, CSS_ y _JavaScript_, con un enfoque progresivo: en cada clase/version se agregan nuevas funcionalidades, mejoras visuales o reglas de juego.
+## 🛠️ Tecnologías Utilizadas
+* HTML5
+* CSS3
+* JavaScript (vanilla)
+* DOM (Document Object Model)
 
 ## 🕹️ Funcionalidades implementadas durante el tercer semestre
 
