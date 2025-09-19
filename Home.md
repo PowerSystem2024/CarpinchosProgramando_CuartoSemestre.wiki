@@ -87,8 +87,7 @@ Nuestro grupo esta trabajando en **CapyGaming**, un E-commerce de productos game
 
 ### 🔸 Tecnologías utilizadas
 
-* **Java + Spring Boot** (backend)
-* **Node.js** (ecosistema JavaScript)
+* **Node.js + Express** (backend)
 * **Vue.js** (frontend dinámico)
 * **HTML / CSS / JavaScript** (estructura y estilos)
 * **PostgreSQL** (base de datos)
